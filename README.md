@@ -1,4 +1,4 @@
-# Local Manifests for Motorola SM7450 (Edge 50 Fusion / tank)
+# Local Manifests for Motorola SM7450 (Motorola Edge 50 / tank)
 
 This repository contains the local manifest for building LineageOS 23.2 / AOSP based ROMs for Motorola SM7450 devices (`tank` / `sm7450-common`).
 
