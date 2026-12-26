@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="ajimsjames" fetch="https://github.com/ajimsjames" revision="lineage-23.2" />
+  <remote name="FrogQmark" fetch="https://github.com/FrogQmark" revision="lineage-24" />
 
   <!-- device -->
-  <project name="android_device_motorola_tank" path="device/motorola/tank" remote="ajimsjames" />
-  <project name="android_device_motorola_sm7450-common" path="device/motorola/sm7450-common" remote="ajimsjames" />
+  <project name="android_device_motorola_tank" path="device/motorola/tank" remote="FrogQmark" />
+  <project name="android_device_motorola_sm7450-common" path="device/motorola/sm7450-common" remote="FrogQmark" />
 
   <!-- hardware -->
-  <project name="android_hardware_motorola" path="hardware/motorola" remote="ajimsjames" />
+  <project name="android_hardware_motorola" path="hardware/motorola" remote="FrogQmark" />
 
   <!-- vendor -->
-  <project name="proprietary_vendor_motorola_tank" path="vendor/motorola/tank" remote="ajimsjames" />
-  <project name="proprietary_vendor_motorola_sm7450-common" path="vendor/motorola/sm7450-common" remote="ajimsjames" />
-  
+  <project name="proprietary_vendor_motorola_tank" path="vendor/motorola/tank" remote="FrogQmark" />
+  <project name="proprietary_vendor_motorola_sm7450-common" path="vendor/motorola/sm7450-common" remote="FrogQmark" />
+
   <!-- kernel -->
-  <project name="android_kernel_motorola_sm7450" path="kernel/motorola/sm7450" remote="ajimsjames" />
-  <project name="android_kernel_motorola_sm7450-modules" path="kernel/motorola/sm7450-modules" remote="ajimsjames" />
-  <project name="android_kernel_motorola_sm7450-devicetrees" path="kernel/motorola/sm7450-devicetrees" remote="ajimsjames" />
+  <project name="android_kernel_motorola_sm7450" path="kernel/motorola/sm7450" remote="FrogQmark" revision="lineage-24.0" />
+  <project name="android_kernel_motorola_sm7450-modules" path="kernel/motorola/sm7450-modules" remote="FrogQmark" />
+  <project name="android_kernel_motorola_sm7450-devicetrees" path="kernel/motorola/sm7450-devicetrees" remote="FrogQmark" />
 </manifest>
