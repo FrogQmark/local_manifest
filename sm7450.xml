@@ -11,7 +11,7 @@
 
   <!-- vendor -->
   <project name="proprietary_vendor_motorola_tank" path="vendor/motorola/tank" remote="FrogQmark" />
-  <project name="proprietary_vendor_motorola_sm7450-common" path="vendor/motorola/sm7450-common" remote="FrogQmark" />
+  <project name="proprietary_vendor_motorola_sm7450-common" path="vendor/motorola/sm7450-common" remote="FrogQmark" revision="lineage-23.2" />
 
   <!-- kernel -->
   <project name="android_kernel_motorola_sm7450" path="kernel/motorola/sm7450" remote="FrogQmark" revision="lineage-24.0" />
