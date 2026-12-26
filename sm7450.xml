@@ -3,8 +3,8 @@
   <remote name="FrogQmark" fetch="https://github.com/FrogQmark" revision="lineage-24" />
 
   <!-- device -->
-  <project name="android_device_motorola_tank" path="device/motorola/tank" remote="FrogQmark" />
-  <project name="android_device_motorola_sm7450-common" path="device/motorola/sm7450-common" remote="FrogQmark" />
+  <project name="android_device_motorola_tank" path="device/motorola/tank" remote="FrogQmark" revision="axion-23.2" />
+  <project name="android_device_motorola_sm7450-common" path="device/motorola/sm7450-common" remote="FrogQmark" revision="axion-23.2" />
 
   <!-- hardware -->
   <project name="android_hardware_motorola" path="hardware/motorola" remote="FrogQmark" />
